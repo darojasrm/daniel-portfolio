@@ -31,7 +31,7 @@ export const projects = [
       "JWT",
       "Vercel + Render",
     ],
-    image: "/projects/expense-dashboard.png",
+    image: "/projects/loonly-dashboard.png",
     demo: "https://every-penni.vercel.app/",
     github: "https://github.com/darojasrm/Every-Penni",
   },
