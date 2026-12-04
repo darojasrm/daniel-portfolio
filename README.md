@@ -1,16 +1,63 @@
-# React + Vite
+# Daniel Rojas — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![CI](https://github.com/darojasrm/daniel-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/darojasrm/daniel-portfolio/actions/workflows/ci.yml)
 
-Currently, two official plugins are available:
+**Live:** [daniel-rojas-dev.vercel.app](https://daniel-rojas-dev.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+My personal site: who I am as a full-stack developer, what I've built, and how to reach me.
 
-## React Compiler
+![Portfolio preview](public/og-image.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Featured project
 
-## Expanding the ESLint configuration
+**[Loonly](https://every-penni.vercel.app/)**: personal finance for Canadian freelancers. It tracks
+expenses and income, shows the GST/HST registration limit and builds a yearly T2125 summary.
+React, Express, PostgreSQL. [Source code](https://github.com/darojasrm/Every-Penni)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech stack
+
+- **React 19** with **Vite 8**
+- **Tailwind CSS 4** plus a small custom stylesheet (`src/styles/main.css`)
+- **ESLint** for code quality
+- **GitHub Actions** for CI and **Vercel** for hosting
+
+## Project structure
+
+```text
+src/
+├── components/   # One component per page section (Navbar, Hero, Projects, Skills, About, Contact)
+├── data/         # Content kept apart from layout: projects.js, skills.js
+├── styles/       # Shared classes: panels, buttons, tags, project cards
+└── main.jsx
+public/           # Served as-is: logo, project screenshots, link-preview image
+```
+
+To add or update a project, edit `src/data/projects.js`. Its `status` field (`"live"` or
+`"building"`) controls both the Projects section and the pipeline box in the hero.
+
+## Running locally
+
+Requires **Node.js 22**.
+
+```bash
+npm install
+npm run dev       # http://localhost:5173
+```
+
+| Script            | What it does                         |
+| ----------------- | ------------------------------------ |
+| `npm run dev`     | Start the dev server with hot reload |
+| `npm run lint`    | Check the code with ESLint           |
+| `npm run build`   | Build the production site to `dist/` |
+| `npm run preview` | Serve the built site locally         |
+
+## CI and deployment
+
+- Every pull request and every push to `main` runs **install → lint → build** in GitHub Actions
+  ([workflow](.github/workflows/ci.yml)). A broken build shows up on the PR before it is merged.
+- Vercel deploys `main` to production automatically and gives each pull request its own preview URL.
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/daniel-rojas-088897216)
+- [GitHub](https://github.com/darojasrm)
