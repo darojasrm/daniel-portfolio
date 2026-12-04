@@ -1,93 +1,47 @@
+// status: "live" → full case-study card with demo and repo links.
+//         "building" → compact card, no links until the repo exists.
 export const projects = [
   {
-    id: 1,
-
-    title: "Service Operations Platform",
-
-    category: "Business Workflow System",
-
+    id: "loonly",
+    status: "live",
+    title: "Loonly",
+    category: "Personal finance for Canadian freelancers",
     headline:
-      "A full-stack platform designed to streamline service requests, technician assignment, and operational tracking.",
-
-    description:
-      "This platform helps service-based businesses organize customer requests, manage technicians, and track operational progress through a centralized dashboard system.",
-
-    why: "I wanted to explore how software could improve operational workflows for service businesses by centralizing communication, scheduling, and ticket management.",
-
+      "Track every dollar and be ready for tax time — expenses, income, GST/HST and a yearly T2125 summary in one place.",
+    why: "Freelancers and side hustlers mix personal and business money, and tax season turns into guesswork. I wanted one app that keeps both apart from day one and does the Canadian tax maths for you.",
     features: [
-      "Ticket creation and management",
-      "Technician assignment system",
-      "Authentication and protected routes",
-      "Status tracking dashboard",
-      "Customer and service records",
+      "Expenses marked as business, personal or partly business",
+      "Income tracking with monthly earned vs. spent",
+      "GST/HST card with registration limit and quarterly balance",
+      "Yearly T2125 summary grouped by tax line",
+      "Monthly budget, CSV export, data download and account deletion",
     ],
-
-    challenges: [
-      "Designing scalable backend routes",
-      "Managing application state",
-      "Structuring business workflows logically",
+    decisions: [
+      "Business share stored per expense, so a phone bill can be 40% business and the T2125 picks up only that part",
+      "Dates kept as plain YYYY-MM-DD end to end, avoiding the classic off-by-one-day timezone bug",
+      "Input validation on every route, rate-limited login and a strict CORS allow-list",
+      "Schema changes shipped as re-runnable SQL migrations",
     ],
-
-    improvements: [
-      "Real-time notifications",
-      "Role-based permissions",
-      "Analytics dashboard",
+    stack: [
+      "React 19",
+      "Tailwind CSS",
+      "Node.js",
+      "Express 5",
+      "PostgreSQL (Neon)",
+      "JWT",
+      "Vercel + Render",
     ],
-
-    stack: ["React", "Node.js", "Express", "MongoDB", "REST API"],
-
-    image: "/projects/service-platform.png",
-
-    demo: "#",
-
-    github: "#",
-
-    featured: true,
-  },
-
-  {
-    id: 2,
-
-    title: "Expense Tracker Dashboard",
-
-    category: "Financial Management App",
-
-    headline:
-      "A dashboard-focused finance application for tracking expenses, categories, and spending behavior.",
-
-    description:
-      "A personal finance platform designed to help users manage expenses, visualize spending patterns, and organize financial activity.",
-
-    why: "I wanted to build a data-driven dashboard application focused on clean UI design and practical usability.",
-
-    features: [
-      "Expense categorization",
-      "Monthly summaries",
-      "Authentication system",
-      "Charts and visual analytics",
-      "Responsive dashboard layout",
-    ],
-
-    challenges: [
-      "Handling financial data visualization",
-      "Designing intuitive dashboard layouts",
-      "Improving responsive behavior",
-    ],
-
-    improvements: [
-      "Budget planning tools",
-      "Savings goals",
-      "Exportable reports",
-    ],
-
-    stack: ["React", "PostgreSQL", "Chart.js", "Express"],
-
     image: "/projects/expense-dashboard.png",
-
-    demo: "#",
-
-    github: "#",
-
-    featured: true,
+    demo: "https://every-penni.vercel.app/",
+    github: "https://github.com/darojasrm/Every-Penni",
+  },
+  {
+    id: "service-ops",
+    status: "building",
+    title: "Service Operations Platform",
+    category: "Business workflow system",
+    headline:
+      "A platform for service businesses to log customer requests, assign technicians and follow every job from open to done.",
+    stack: ["React", "Node.js", "Express", "PostgreSQL"],
   },
 ];
