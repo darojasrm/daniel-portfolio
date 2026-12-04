@@ -1,8 +1,9 @@
-const pipelineProjects = [
-  "Service Operations Platform",
-  "Expense Tracker Dashboard",
-  "AI Portfolio Builder Concept",
-];
+import { projects } from "../data/projects";
+
+const statusLabels = {
+  live: { text: "Live", className: "text-emerald-300" },
+  building: { text: "Building", className: "text-amber-300" },
+};
 
 export default function Hero() {
   return (
@@ -92,11 +93,17 @@ export default function Hero() {
             <h3 className="font-bold text-white">Project Pipeline</h3>
 
             <div className="mt-4 grid gap-3">
-              {pipelineProjects.map((project) => (
-                <div key={project} className="pipeline-row">
-                  <span>{project}</span>
-                  <span className="text-cyan-300">Active</span>
-                </div>
+              {projects.map((project) => (
+                <a
+                  key={project.id}
+                  href="#projects"
+                  className="pipeline-row hover:border-cyan-300/30"
+                >
+                  <span>{project.title}</span>
+                  <span className={statusLabels[project.status].className}>
+                    {statusLabels[project.status].text}
+                  </span>
+                </a>
               ))}
             </div>
           </div>
