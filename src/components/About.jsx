@@ -1,8 +1,8 @@
-const strengths = [
-  "Full-stack: database to interface",
-  "Works async across time zones",
-  "Specs and tests before merge",
-  "English and Spanish",
+const quickFacts = [
+  { label: "Based in", value: "Toronto, ON" },
+  { label: "Current role", value: "Full-Stack Developer, Grupo LyN" },
+  { label: "Education", value: "Computer Programming diploma, Seneca College (2025)" },
+  { label: "Languages", value: "English (professional), Spanish (native)" },
 ];
 
 const workingHabits = [
@@ -68,15 +68,18 @@ export default function About() {
 
         <div className="grid gap-6">
           <div className="glass-panel-soft rounded-3xl card-padding">
-            <p className="mini-label">What I bring</p>
+            <p className="mini-label">Quick facts</p>
 
-            <div className="mt-5 flex flex-wrap gap-2">
-              {strengths.map((item) => (
-                <span key={item} className="tech-tag">
-                  {item}
-                </span>
+            <dl className="mt-5 grid gap-3">
+              {quickFacts.map((fact) => (
+                <div key={fact.label}>
+                  <dt className="text-xs uppercase tracking-wider text-slate-500">
+                    {fact.label}
+                  </dt>
+                  <dd className="mt-0.5 text-sm text-slate-100">{fact.value}</dd>
+                </div>
               ))}
-            </div>
+            </dl>
           </div>
 
           <div className="glass-panel-soft rounded-3xl card-padding">
