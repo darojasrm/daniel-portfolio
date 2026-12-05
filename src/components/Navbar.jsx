@@ -1,6 +1,7 @@
 import { useState } from "react";
 
 const sectionLinks = [
+  { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
   { href: "#skills", label: "Skills" },
   { href: "#about", label: "About" },
@@ -10,7 +11,7 @@ const sectionLinks = [
 const socialLinks = [
   { href: "https://github.com/darojasrm", label: "GitHub" },
   {
-    href: "https://www.linkedin.com/in/daniel-rojas-088897216",
+    href: "https://www.linkedin.com/in/daniel-rojas-developer",
     label: "LinkedIn",
   },
 ];

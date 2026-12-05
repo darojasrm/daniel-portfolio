@@ -1,25 +1,25 @@
-const focusAreas = [
-  "Full-stack web applications",
-  "Business workflow systems",
-  "Backend APIs",
-  "SaaS product ideas",
+const strengths = [
+  "Full-stack: database to interface",
+  "Works async across time zones",
+  "Specs and tests before merge",
+  "English and Spanish",
 ];
 
-const values = [
+const workingHabits = [
   {
-    title: "Problem-first thinking",
+    title: "Start from the problem",
     description:
-      "I try to understand the workflow or business problem before jumping into code.",
+      "Loonly’s features came from one question: what does a freelancer need ready at tax time?",
   },
   {
-    title: "Practical software",
+    title: "Small, reviewable changes",
     description:
-      "I like building tools that feel useful, organized, and clear for real users.",
+      "One branch and one pull request per change, and every database migration ships with a rollback script.",
   },
   {
-    title: "Product mindset",
+    title: "Handle the edge cases",
     description:
-      "I care about how software looks, feels, works, and why it should exist.",
+      "Like keeping dates as plain YYYY-MM-DD end to end, so time zones never shift an expense to the wrong day.",
   },
 ];
 
@@ -30,46 +30,48 @@ export default function About() {
         <p className="section-label">About</p>
 
         <h2 className="section-title">
-          I build with code, product thinking, and real-world problems in mind.
+          I like software that solves one specific problem well.
         </h2>
 
         <p className="section-description">
-          I’m Daniel, a software developer focused on building practical
-          full-stack applications that solve real problems.
+          I pick projects with a real user and a real constraint, then take
+          them all the way to a live product.
         </p>
       </div>
 
       <div className="mt-14 grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
         <div className="glass-panel glow-on-hover rounded-3xl card-padding">
-          <p className="mini-label">Developer Profile</p>
+          <p className="mini-label">My story so far</p>
 
           <div className="mt-6 space-y-5 body-muted">
             <p>
-              I’m especially interested in business tools, workflow systems,
-              dashboards, and SaaS products — software that helps people
-              organize work and make better decisions.
+              I studied Systems and Computing Engineering at Universidad de
+              Caldas in Colombia, then earned a Computer Programming diploma
+              from Seneca College in Toronto in 2025.
             </p>
 
             <p>
-              My approach is not just to write code, but to understand the
-              problem, design a useful solution, and build something reliable,
-              organized, and easy to use.
+              Today I’m a full-stack developer at Grupo LyN, working remotely
+              with a team in Spain. Each feature starts as a written spec, goes
+              through its own branch and pull request, and is checked by tests
+              and CI before it reaches main.
             </p>
 
             <p>
-              I’m currently improving my skills in React, Node.js, backend
-              development, APIs, databases, and product-focused application
-              design.
-            </p>
-          </div>
+              Loonly, my own project, started from a specific problem:
+              freelancers in Canada mix business and personal money, and tax
+              season turns into guesswork. That problem drove every decision,
+              from how an expense can be partly business to what the yearly
+              T2125 summary needs.
+            </p>          </div>
         </div>
 
         <div className="grid gap-6">
           <div className="glass-panel-soft rounded-3xl card-padding">
-            <p className="mini-label">Current Focus</p>
+            <p className="mini-label">What I bring</p>
 
             <div className="mt-5 flex flex-wrap gap-2">
-              {focusAreas.map((item) => (
+              {strengths.map((item) => (
                 <span key={item} className="tech-tag">
                   {item}
                 </span>
@@ -78,10 +80,10 @@ export default function About() {
           </div>
 
           <div className="glass-panel-soft rounded-3xl card-padding">
-            <p className="mini-label">How I Think</p>
+            <p className="mini-label">How I work</p>
 
             <div className="mt-5 grid gap-4">
-              {values.map((item) => (
+              {workingHabits.map((item) => (
                 <div key={item.title}>
                   <h3 className="font-semibold text-white">{item.title}</h3>
                   <p className="mt-1 text-sm leading-6 text-slate-400">

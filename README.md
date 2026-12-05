@@ -25,8 +25,8 @@ React, Express, PostgreSQL. [Source code](https://github.com/darojasrm/Every-Pen
 
 ```text
 src/
-├── components/   # One component per page section (Navbar, Hero, Projects, Skills, About, Contact)
-├── data/         # Content kept apart from layout: projects.js, skills.js
+├── components/   # One component per page section (Navbar, Hero, Experience, Projects, Skills, About, Contact)
+├── data/         # Content kept apart from layout: experience.js, projects.js, skills.js
 ├── styles/       # Shared classes: panels, buttons, tags, project cards
 └── main.jsx
 public/           # Served as-is: logo, project screenshots, link-preview image
@@ -59,5 +59,5 @@ npm run dev       # http://localhost:5173
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/daniel-rojas-088897216)
+- [LinkedIn](https://www.linkedin.com/in/daniel-rojas-developer)
 - [GitHub](https://github.com/darojasrm)
