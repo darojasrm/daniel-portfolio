@@ -6,11 +6,11 @@ export default function Skills() {
       <div className="section-header">
         <p className="section-label">Skills</p>
 
-        <h2 className="section-title">Current tech stack and focus areas</h2>
+        <h2 className="section-title">What I’ve used in shipped work</h2>
 
         <p className="section-description">
-          My current focus is building full-stack applications, backend systems,
-          and business-oriented software with practical real-world utility.
+          Every tool here appears in my work at Grupo LyN, in Loonly or in this
+          site.
         </p>
       </div>
 

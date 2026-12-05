@@ -10,23 +10,24 @@ export default function Hero() {
     <section id="home" className="section-container hero-layout">
       <div>
         <p className="hero-badge">
-          Software developer focused on full-stack web applications and business
-          systems
+          Full-stack developer · Toronto, ON
         </p>
 
         <h1 className="hero-title">
-          I build digital tools that solve operational problems.
+          I build web apps from database to deploy.
         </h1>
 
         <p className="hero-description">
-          I’m Daniel, a software developer focused on practical web
-          applications, backend systems, and product-focused software that
-          improves workflows, organization, and user experience.
+          I’m Daniel, a full-stack developer working with React, TypeScript,
+          Node.js and PostgreSQL. At Grupo LyN I build scheduling and
+          resource-planning features for a construction company’s planning
+          platform. On my own I built Loonly, a live expense and tax tracker for
+          Canadian freelancers.
         </p>
 
         <div className="hero-actions">
-          <a href="#projects" className="primary-button">
-            View Projects
+          <a href="#experience" className="primary-button">
+            See my work
           </a>
 
           <a href="#contact" className="secondary-button">
@@ -45,7 +46,7 @@ export default function Hero() {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/daniel-rojas-088897216"
+            href="https://www.linkedin.com/in/daniel-rojas-developer"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-white"
@@ -69,23 +70,28 @@ export default function Hero() {
             </div>
 
             <pre className="code-preview">
-              {`const developer = {
-  focus: "Full-Stack Web Apps",
-  builds: "Business Systems",
-  mindset: "Product Thinking"
+              {`const loonly = {
+  frontend: "React + Tailwind",
+  api: "Express + JWT",
+  database: "PostgreSQL",
+  status: "live",
 };`}
             </pre>
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2">
             <div className="dashboard-mini-card">
-              <p className="mini-label">Current Focus</p>
-              <p className="mt-3 text-sm text-slate-100">APIs + Dashboards</p>
+              <p className="mini-label">Currently</p>
+              <p className="mt-3 text-sm text-slate-100">
+                Full-Stack Developer at Grupo LyN
+              </p>
             </div>
 
             <div className="dashboard-mini-card">
-              <p className="mini-label">Building</p>
-              <p className="mt-3 text-sm text-slate-100">Workflow Tools</p>
+              <p className="mini-label">Strongest at</p>
+              <p className="mt-3 text-sm text-slate-100">
+                PostgreSQL + React
+              </p>
             </div>
           </div>
 

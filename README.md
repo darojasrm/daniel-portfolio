@@ -59,5 +59,5 @@ npm run dev       # http://localhost:5173
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/daniel-rojas-088897216)
+- [LinkedIn](https://www.linkedin.com/in/daniel-rojas-developer)
 - [GitHub](https://github.com/darojasrm)

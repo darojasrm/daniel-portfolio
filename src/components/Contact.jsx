@@ -5,12 +5,12 @@ export default function Contact() {
         <p className="section-label">Contact</p>
 
         <h2 className="section-title max-w-3xl mx-auto">
-          Interested in working together?
+          Looking for a junior developer?
         </h2>
 
         <p className="section-description mx-auto">
-          I’m currently open to entry-level software development, web
-          development, IT support, and internship opportunities.
+          I’m based in Toronto and open to junior software developer roles.
+          Email is the fastest way to reach me.
         </p>
 
         <div className="mt-10 flex flex-wrap justify-center gap-4">
@@ -28,7 +28,7 @@ export default function Contact() {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/daniel-rojas-088897216"
+            href="https://www.linkedin.com/in/daniel-rojas-developer"
             target="_blank"
             rel="noopener noreferrer"
             className="secondary-button"
@@ -38,7 +38,15 @@ export default function Contact() {
         </div>
 
         <div className="mt-10 border-t border-white/10 pt-6 text-sm text-slate-500">
-          Built with React, Tailwind CSS, and a product-focused mindset.
+          Built with React, Vite and Tailwind CSS ·{" "}
+          <a
+            href="https://github.com/darojasrm/daniel-portfolio"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-slate-400 hover:text-white"
+          >
+            Source on GitHub
+          </a>
         </div>
       </div>
     </section>
