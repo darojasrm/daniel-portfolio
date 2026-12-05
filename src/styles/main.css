@@ -205,17 +205,17 @@
 
 .hero-title {
   max-width: 10ch;
-  font-size: clamp(4rem, 8vw, 6rem);
+  font-size: clamp(3.25rem, 7vw, 5rem);
   font-weight: 800;
   line-height: 0.92;
   letter-spacing: -0.07em;
 }
 
 .hero-description {
-  margin-top: 2rem;
+  margin-top: 1.5rem;
   max-width: 34rem;
   font-size: 1.2rem;
-  line-height: 1.9;
+  line-height: 1.7;
   color: #d6deeb;
 }
 
@@ -223,13 +223,13 @@
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-  margin-top: 2.75rem;
+  margin-top: 2rem;
 }
 
 .hero-socials {
   display: flex;
   gap: 1.5rem;
-  margin-top: 2.25rem;
+  margin-top: 1.5rem;
   font-size: 0.95rem;
   color: #94a3b8;
 }
@@ -429,17 +429,20 @@
 
 /* HERO LAYOUT */
 
+/* Top padding kept small so the headline and buttons fit on a laptop
+   screen (1440x900) without scrolling. */
 .hero-layout {
   display: grid;
-  gap: 5rem;
+  gap: 3.5rem;
   align-items: center;
-  min-height: 92vh;
-  padding-top: 7rem;
-  padding-bottom: 7rem;
+  padding-top: 3rem;
+  padding-bottom: 5rem;
 }
 
 @media (min-width: 768px) {
   .hero-layout {
     grid-template-columns: 1.05fr 0.95fr;
+    gap: 5rem;
+    padding-top: 4rem;
   }
 }
