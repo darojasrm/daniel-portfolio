@@ -84,7 +84,7 @@ function LiveProject({ project, reverse }) {
             rel="noopener noreferrer"
             className="primary-button"
           >
-            Live Demo
+            Try the demo
           </a>
 
           <a
@@ -96,6 +96,10 @@ function LiveProject({ project, reverse }) {
             Source Code
           </a>
         </div>
+
+        {project.demoNote && (
+          <p className="mt-3 text-xs text-slate-400">{project.demoNote}</p>
+        )}
       </div>
     </article>
   );

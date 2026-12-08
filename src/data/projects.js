@@ -32,7 +32,9 @@ export const projects = [
       "Vercel + Render",
     ],
     image: "/projects/loonly-dashboard.png",
-    demo: "https://every-penni.vercel.app/",
+    // ?demo opens a private demo account with sample data straight away.
+    demo: "https://every-penni.vercel.app/?demo",
+    demoNote: "No sign-up: opens a private demo account with sample data.",
     github: "https://github.com/darojasrm/Every-Penni",
   },
   {
