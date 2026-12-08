@@ -1,3 +1,5 @@
+import Reveal from "./Reveal";
+
 const quickFacts = [
   { label: "Based in", value: "Toronto, ON" },
   { label: "Current role", value: "Full-Stack Developer, Grupo LyN" },
@@ -26,7 +28,7 @@ const workingHabits = [
 export default function About() {
   return (
     <section id="about" className="section-container">
-      <div className="section-header">
+      <Reveal className="section-header">
         <p className="section-label">About</p>
 
         <h2 className="section-title">
@@ -37,10 +39,10 @@ export default function About() {
           I pick projects with a real user and a real constraint, then take
           them all the way to a live product.
         </p>
-      </div>
+      </Reveal>
 
       <div className="mt-14 grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
-        <div className="glass-panel glow-on-hover rounded-3xl card-padding">
+        <Reveal className="glass-panel glow-on-hover rounded-3xl card-padding">
           <p className="mini-label">My story so far</p>
 
           <div className="mt-6 space-y-5 body-muted">
@@ -63,10 +65,11 @@ export default function About() {
               season turns into guesswork. That problem drove every decision,
               from how an expense can be partly business to what the yearly
               T2125 summary needs.
-            </p>          </div>
-        </div>
+            </p>
+          </div>
+        </Reveal>
 
-        <div className="grid gap-6">
+        <Reveal className="grid gap-6" delay={0.1}>
           <div className="glass-panel-soft rounded-3xl card-padding">
             <p className="mini-label">Quick facts</p>
 
@@ -96,7 +99,7 @@ export default function About() {
               ))}
             </div>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

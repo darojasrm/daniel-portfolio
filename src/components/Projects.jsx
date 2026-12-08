@@ -1,3 +1,4 @@
+import Reveal from "./Reveal";
 import { projects } from "../data/projects";
 
 const liveProjects = projects.filter((project) => project.status === "live");
@@ -124,7 +125,7 @@ function BuildingProject({ project }) {
 export default function Projects() {
   return (
     <section id="projects" className="section-container">
-      <div className="section-header">
+      <Reveal className="section-header">
         <p className="section-label">Projects</p>
 
         <h2 className="section-title">
@@ -135,22 +136,22 @@ export default function Projects() {
           Full-stack applications built around real workflows — from the
           database schema to the deployed product.
         </p>
-      </div>
+      </Reveal>
 
       <div className="mt-14 space-y-16">
         {liveProjects.map((project, index) => (
-          <LiveProject
-            key={project.id}
-            project={project}
-            reverse={index % 2 !== 0}
-          />
+          <Reveal key={project.id}>
+            <LiveProject project={project} reverse={index % 2 !== 0} />
+          </Reveal>
         ))}
       </div>
 
       {buildingProjects.length > 0 && (
         <div className="mt-10 grid gap-6">
           {buildingProjects.map((project) => (
-            <BuildingProject key={project.id} project={project} />
+            <Reveal key={project.id}>
+              <BuildingProject project={project} />
+            </Reveal>
           ))}
         </div>
       )}
