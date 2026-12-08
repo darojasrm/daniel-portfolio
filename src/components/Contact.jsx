@@ -1,7 +1,9 @@
+import Reveal from "./Reveal";
+
 export default function Contact() {
   return (
     <section id="contact" className="section-container">
-      <div className="glass-panel hero-glow rounded-3xl card-padding text-center">
+      <Reveal className="glass-panel hero-glow rounded-3xl card-padding text-center">
         <p className="section-label">Contact</p>
 
         <h2 className="section-title max-w-3xl mx-auto">
@@ -48,7 +50,7 @@ export default function Contact() {
             Source on GitHub
           </a>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }

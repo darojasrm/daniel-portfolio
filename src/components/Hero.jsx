@@ -1,3 +1,4 @@
+import Reveal from "./Reveal";
 import { projects } from "../data/projects";
 
 const statusLabels = {
@@ -8,7 +9,7 @@ const statusLabels = {
 export default function Hero() {
   return (
     <section id="home" className="section-container hero-layout">
-      <div>
+      <Reveal>
         <p className="hero-badge">
           Full-stack developer · Toronto, ON
         </p>
@@ -58,9 +59,9 @@ export default function Hero() {
             Email
           </a>
         </div>
-      </div>
+      </Reveal>
 
-      <div className="glass-panel hero-panel">
+      <Reveal className="glass-panel hero-panel" delay={0.15}>
         <div className="relative grid gap-4">
           <div className="dashboard-card">
             <div className="mb-8 flex gap-3">
@@ -114,7 +115,7 @@ export default function Hero() {
             </div>
           </div>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }
